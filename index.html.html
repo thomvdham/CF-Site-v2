@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Finance Nederland | Alles over Bedrijfsovernames, Waarderingen & Financiering</title>
+    <meta name="description" content="Dé kennisbron over corporate finance in Nederland. Leer alles over bedrijfsverkoop, overnames, waarderingsmethoden (DCF, multiples), schuldfinanciering en de M&A-markt. Gratis en onafhankelijk.">
+    <meta name="keywords" content="corporate finance nederland, bedrijfsverkoop proces, bedrijfsovername stappen, DCF waardering, EBITDA multiples nederland, bedrijfswaardering, sell-side proces, buy-side advisory, schuldfinanciering overname, M&A nederland, fusies en overnames uitleg, enterprise value berekenen, overnameproces, informatiememorandum, due diligence, leveraged buyout nederland">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.corporatefinancegids.nl/">
+    <meta property="og:title" content="Corporate Finance Nederland | De Complete Gids">
+    <meta property="og:description" content="Alles over bedrijfsverkoop, overnames, waarderingen en financiering in Nederland. Onafhankelijke kennis voor ondernemers en bestuurders.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"Corporate Finance Gids Nederland","url":"https://www.corporatefinancegids.nl","description":"Onafhankelijk kennisplatform over corporate finance in Nederland.","inLanguage":"nl"}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hoe werkt een bedrijfsverkoop in Nederland?","acceptedAnswer":{"@type":"Answer","text":"Een bedrijfsverkoop verloopt in vijf fasen: voorbereiding en waardering, opstellen informatiememorandum, marktbenadering en indicatieve biedingen, due diligence, en tot slot onderhandeling, signing en closing. Het proces duurt gemiddeld 6 tot 12 maanden."}},{"@type":"Question","name":"Welke waarderingsmethoden worden gebruikt bij een bedrijfswaardering?","acceptedAnswer":{"@type":"Answer","text":"De drie meest gebruikte methoden zijn: Discounted Cash Flow (DCF), multiple-waardering (bijv. EV/EBITDA) en vergelijkbare transacties. In de praktijk worden deze gecombineerd voor een waardebandbreedte."}},{"@type":"Question","name":"Wat zijn gangbare EBITDA multiples in Nederland?","acceptedAnswer":{"@type":"Answer","text":"EBITDA multiples variëren per sector: technologie 8x-18x, healthcare 8x-14x, zakelijke dienstverlening 6x-10x, industrie 4x-8x. De exacte multiple hangt af van groei, winstgevendheid, marktpositie en andere factoren."}},{"@type":"Question","name":"Wat kost een corporate finance adviseur?","acceptedAnswer":{"@type":"Answer","text":"Gangbare structuren zijn een retainer (€3.000-€15.000/maand), success fee (1-5% van transactiewaarde), of een combinatie. Waarderingen kosten €5.000-€30.000+."}},{"@type":"Question","name":"Hoe wordt een overname gefinancierd?","acceptedAnswer":{"@type":"Answer","text":"Met een mix van senior bankfinanciering (2,5-4x EBITDA), mezzanine, vendor loans en eigen vermogen. Bij een LBO wordt het merendeel met vreemd vermogen gefinancierd."}}]}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        :root{--navy:#0a1628;--navy-mid:#12233d;--navy-light:#1a3052;--gold:#c9a84c;--gold-light:#dfc478;--cream:#faf8f3;--cream-dark:#ede8dd;--text-dark:#1a1a2e;--text-mid:#4a4a5a;--text-light:#8a8a9a;--white:#fff;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'DM Sans','Segoe UI',sans-serif}
+        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;font-size:16px}
+        body{font-family:var(--font-body);color:var(--text-dark);background:var(--cream);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+        /* NAV */
+        nav{position:fixed;top:0;width:100%;z-index:1000;padding:1.25rem 3rem;display:flex;justify-content:space-between;align-items:center;transition:all .4s;background:transparent}
+        nav.scrolled{background:rgba(10,22,40,.97);padding:.85rem 3rem;backdrop-filter:blur(16px);box-shadow:0 2px 40px rgba(0,0,0,.15)}
+        .nav-logo{font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:var(--white);text-decoration:none;letter-spacing:.02em}
+        .nav-logo span{color:var(--gold);font-style:italic}
+        .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+        .nav-links a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.8rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;transition:color .3s;position:relative}
+        .nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--gold);transition:width .3s}
+        .nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{width:100%}
+        .nav-cta-btn{background:var(--gold)!important;color:var(--navy)!important;padding:.55rem 1.25rem;border-radius:2px;font-weight:600!important;cursor:pointer;transition:all .3s!important}
+        .nav-cta-btn:hover{background:var(--gold-light)!important;transform:translateY(-1px)}.nav-cta-btn::after{display:none!important}
+        .mobile-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+        .mobile-toggle span{width:24px;height:2px;background:var(--white);transition:.3s}
+
+        /* HERO */
+        .hero{position:relative;min-height:100vh;display:flex;align-items:center;background:var(--navy);overflow:hidden}
+        .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(201,168,76,.07) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(26,48,82,.6) 0%,transparent 50%),linear-gradient(160deg,var(--navy) 0%,#0d1d35 50%,var(--navy-mid) 100%)}
+        .hero-pattern{position:absolute;inset:0;opacity:.025;background-image:linear-gradient(rgba(201,168,76,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.5) 1px,transparent 1px);background-size:60px 60px}
+        .hero-content{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:10rem 3rem 6rem;text-align:center}
+        .hero-badge{display:inline-block;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);padding:.4rem 1.25rem;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:2rem;opacity:0;animation:fadeUp .8s ease forwards .2s}
+        .hero h1{font-family:var(--font-display);font-size:clamp(2.6rem,5vw,4rem);font-weight:600;color:var(--white);line-height:1.15;margin-bottom:1.5rem;opacity:0;animation:fadeUp .8s ease forwards .4s}
+        .hero h1 em{font-style:italic;color:var(--gold)}
+        .hero-sub{font-size:1.15rem;line-height:1.8;color:rgba(255,255,255,.6);max-width:680px;margin:0 auto 2.5rem;opacity:0;animation:fadeUp .8s ease forwards .6s}
+        .hero-topics{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:0;animation:fadeUp .8s ease forwards .8s}
+        .hero-topic{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:.6rem 1.25rem;font-size:.85rem;color:rgba(255,255,255,.7);text-decoration:none;transition:all .3s}
+        .hero-topic:hover{border-color:var(--gold);color:var(--gold)}
+        .hero-topic svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+
+        /* STICKY CTA */
+        .sticky-cta{position:fixed;bottom:2rem;right:2rem;z-index:999;background:var(--gold);color:var(--navy);border:none;padding:1rem 1.75rem;font-family:var(--font-body);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .3s;box-shadow:0 8px 30px rgba(201,168,76,.35);display:flex;align-items:center;gap:.5rem;opacity:0;transform:translateY(20px);pointer-events:none}
+        .sticky-cta.visible{opacity:1;transform:translateY(0);pointer-events:all}
+        .sticky-cta:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 40px rgba(201,168,76,.4)}
+        .sticky-cta svg{width:18px;height:18px}
+
+        /* MODAL */
+        .modal-overlay{position:fixed;inset:0;background:rgba(10,22,40,.85);backdrop-filter:blur(8px);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+        .modal-overlay.active{opacity:1;pointer-events:all}
+        .modal{background:var(--white);max-width:520px;width:90%;padding:3rem;position:relative;transform:translateY(20px);transition:transform .3s;max-height:90vh;overflow-y:auto}
+        .modal-overlay.active .modal{transform:translateY(0)}
+        .modal-close{position:absolute;top:1.25rem;right:1.25rem;background:none;border:none;font-size:1.5rem;color:var(--text-light);cursor:pointer;width:32px;height:32px;display:flex;align-items:center;justify-content:center;transition:color .3s}
+        .modal-close:hover{color:var(--text-dark)}
+        .modal-label{display:inline-flex;align-items:center;gap:.5rem;color:var(--gold);font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.75rem}
+        .modal-label::before{content:'';width:20px;height:1.5px;background:var(--gold)}
+        .modal h2{font-family:var(--font-display);font-size:1.8rem;font-weight:600;color:var(--text-dark);line-height:1.25;margin-bottom:.75rem}
+        .modal>div>p{font-size:.9rem;color:var(--text-mid);line-height:1.65;margin-bottom:2rem}
+        .form-group{margin-bottom:1.25rem}
+        .form-group label{display:block;font-size:.8rem;font-weight:600;color:var(--text-dark);margin-bottom:.4rem;letter-spacing:.03em}
+        .form-group input,.form-group select,.form-group textarea{width:100%;padding:.75rem 1rem;border:1.5px solid var(--cream-dark);background:var(--cream);font-family:var(--font-body);font-size:.9rem;color:var(--text-dark);transition:border-color .3s;outline:none}
+        .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold)}
+        .form-group textarea{resize:vertical;min-height:80px}
+        .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+        .form-submit{width:100%;padding:1rem;background:var(--navy);color:var(--white);border:none;font-family:var(--font-body);font-size:.875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .3s;margin-top:.5rem}
+        .form-submit:hover{background:var(--navy-light)}
+        .form-privacy{font-size:.75rem;color:var(--text-light);text-align:center;margin-top:1rem;line-height:1.5}
+        .form-success{display:none;text-align:center;padding:2rem 0}
+        .form-success svg{margin-bottom:1rem}
+        .form-success h3{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:var(--text-dark);margin-bottom:.5rem}
+        .form-success p{color:var(--text-mid);font-size:.925rem}
+
+        /* SECTIONS */
+        section{padding:6rem 3rem}.section-inner{max-width:1280px;margin:0 auto}
+        .section-label{display:inline-flex;align-items:center;gap:.75rem;color:var(--gold);font-size:.72rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem}
+        .section-label::before{content:'';width:30px;height:1.5px;background:var(--gold)}
+        .section-title{font-family:var(--font-display);font-size:clamp(2rem,3.5vw,2.8rem);font-weight:600;color:var(--text-dark);line-height:1.2;margin-bottom:1.25rem}
+        .section-intro{font-size:1.05rem;color:var(--text-mid);line-height:1.75;max-width:700px;margin-bottom:3rem}
+        .content-dark{background:var(--navy)}.content-dark .section-title{color:var(--white)}.content-dark .section-intro{color:rgba(255,255,255,.55)}
+        .content-light{background:var(--white)}
+
+        /* TIMELINE */
+        .timeline{position:relative;margin-top:1rem}
+        .timeline::before{content:'';position:absolute;left:28px;top:0;bottom:0;width:2px;background:var(--cream-dark)}
+        .content-dark .timeline::before{background:rgba(255,255,255,.06)}
+        .timeline-step{display:grid;grid-template-columns:56px 1fr;gap:2rem;padding:0 0 3rem;position:relative}
+        .timeline-step:last-child{padding-bottom:0}
+        .timeline-marker{width:56px;height:56px;background:var(--navy);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;position:relative;z-index:1;font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--gold)}
+        .content-dark .timeline-marker{background:var(--navy-mid)}
+        .content-light .timeline-marker{background:var(--white)}
+        .timeline-content h3{font-family:var(--font-display);font-size:1.5rem;font-weight:600;margin-bottom:.75rem;color:var(--text-dark)}
+        .content-dark .timeline-content h3{color:var(--white)}
+        .timeline-content p{font-size:.95rem;line-height:1.8;color:var(--text-mid);margin-bottom:1rem}
+        .content-dark .timeline-content p{color:rgba(255,255,255,.5)}
+        .timeline-details{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.5rem}
+        .timeline-detail{display:flex;align-items:flex-start;gap:.5rem;font-size:.85rem;color:var(--text-mid);line-height:1.5}
+        .content-dark .timeline-detail{color:rgba(255,255,255,.45)}
+        .timeline-detail::before{content:'→';color:var(--gold);font-weight:600;flex-shrink:0;margin-top:1px}
+        .timeline-duration{display:inline-block;background:rgba(201,168,76,.1);color:var(--gold);font-size:.75rem;font-weight:600;padding:.25rem .75rem;letter-spacing:.03em;margin-top:.5rem}
+
+        /* INFO CARDS */
+        .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:1rem}
+        .info-card{background:var(--cream);border:1px solid var(--cream-dark);padding:2.25rem;transition:all .4s;position:relative;overflow:hidden}
+        .content-dark .info-card{background:rgba(255,255,255,.03);border-color:rgba(201,168,76,.1)}
+        .info-card:hover{transform:translateY(-4px);box-shadow:0 16px 50px rgba(10,22,40,.06);border-color:var(--gold)}
+        .info-card::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-light));transform:scaleX(0);transform-origin:left;transition:transform .4s}
+        .info-card:hover::after{transform:scaleX(1)}
+        .info-card-label{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
+        .info-card h3{font-family:var(--font-display);font-size:1.35rem;font-weight:600;color:var(--text-dark);margin-bottom:.75rem;line-height:1.3}
+        .content-dark .info-card h3{color:var(--white)}
+        .info-card p{font-size:.9rem;line-height:1.75;color:var(--text-mid)}
+        .content-dark .info-card p{color:rgba(255,255,255,.5)}
+        .formula-box{background:var(--navy);padding:1.5rem 2rem;margin:1rem 0;border-left:3px solid var(--gold)}
+        .content-dark .formula-box{background:rgba(0,0,0,.2)}
+        .formula-box code{font-family:var(--font-display);font-size:1.1rem;color:var(--gold);font-weight:600}
+        .formula-box .formula-desc{font-size:.8rem;color:rgba(255,255,255,.45);margin-top:.4rem;line-height:1.5}
+
+        /* MULTIPLES */
+        .multiples-section{background:var(--cream)}
+        .multiples-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:start;margin-top:1rem}
+        .multiples-table{background:var(--white);border:1px solid var(--cream-dark);overflow:hidden}
+        .table-header{background:var(--navy);padding:1.25rem 1.75rem;display:flex;justify-content:space-between;align-items:center}
+        .table-header h3{font-family:var(--font-display);font-size:1.15rem;color:var(--white);font-weight:600}
+        .table-header span{font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.05em}
+        .table-row{display:grid;grid-template-columns:1fr 1fr 1fr;padding:.85rem 1.75rem;border-bottom:1px solid var(--cream-dark);transition:background .2s;font-size:.875rem}
+        .table-row:hover{background:var(--cream)}
+        .table-row.header-row{font-weight:600;color:var(--text-light);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;background:var(--cream)}
+        .table-row .sector{color:var(--text-dark);font-weight:500}.table-row .range{color:var(--text-mid)}
+        .table-row .median{color:var(--navy);font-weight:600;font-family:var(--font-display);font-size:1rem}
+        .multiples-context h3{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:var(--text-dark);margin-bottom:1rem}
+        .multiples-context p{font-size:.925rem;line-height:1.8;color:var(--text-mid);margin-bottom:1.25rem}
+        .factor-list{display:flex;flex-direction:column;gap:.75rem;margin-top:1.5rem}
+        .factor-item{display:flex;gap:1rem;align-items:flex-start;padding:1rem 1.25rem;background:var(--white);border:1px solid var(--cream-dark);transition:all .3s}
+        .factor-item:hover{border-color:var(--gold);transform:translateX(4px)}
+        .factor-icon{width:36px;height:36px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);font-size:.85rem;font-weight:700}
+        .factor-item h4{font-size:.9rem;font-weight:600;color:var(--text-dark);margin-bottom:.15rem}
+        .factor-item p{font-size:.8rem;color:var(--text-mid);line-height:1.5}
+
+        /* INLINE CTA */
+        .inline-cta{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);padding:3rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;margin-top:3rem;border:1px solid rgba(201,168,76,.12)}
+        .inline-cta-text h3{font-family:var(--font-display);font-size:1.4rem;font-weight:600;color:var(--white);margin-bottom:.4rem}
+        .inline-cta-text p{font-size:.9rem;color:rgba(255,255,255,.5);line-height:1.5}
+        .inline-cta-btn{background:var(--gold);color:var(--navy);border:none;padding:.85rem 2rem;font-family:var(--font-body);font-size:.825rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .3s;white-space:nowrap;display:flex;align-items:center;gap:.5rem}
+        .inline-cta-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+
+        /* FAQ */
+        .faq-section{background:var(--white)}
+        .faq-layout{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;align-items:start}
+        .faq-list{display:flex;flex-direction:column}
+        .faq-item{border-bottom:1px solid var(--cream-dark);overflow:hidden}
+        .faq-question{padding:1.35rem 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;background:none;border:none;width:100%;text-align:left;font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:var(--text-dark);transition:color .3s}
+        .faq-question:hover{color:var(--gold)}
+        .faq-icon{font-size:1.2rem;color:var(--gold);transition:transform .3s;flex-shrink:0;margin-left:1rem}
+        .faq-item.active .faq-icon{transform:rotate(45deg)}
+        .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s ease}
+        .faq-item.active .faq-answer{max-height:400px;padding-bottom:1.5rem}
+        .faq-answer p{font-size:.9rem;line-height:1.8;color:var(--text-mid)}
+
+        /* FOOTER */
+        footer{background:var(--navy);padding:4rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.1)}
+        .footer-inner{max-width:1280px;margin:0 auto}
+        .footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.06)}
+        .footer-brand p{font-size:.85rem;color:rgba(255,255,255,.35);line-height:1.7;margin-top:1rem;max-width:300px}
+        .footer-col h5{font-family:var(--font-display);font-size:1rem;color:var(--white);font-weight:600;margin-bottom:1rem}
+        .footer-col a{display:block;color:rgba(255,255,255,.35);text-decoration:none;font-size:.85rem;padding:.25rem 0;transition:color .3s}
+        .footer-col a:hover{color:var(--gold)}
+        .footer-bottom{display:flex;justify-content:space-between;align-items:center}
+        .footer-bottom p{font-size:.75rem;color:rgba(255,255,255,.2)}
+        .footer-bottom-links{display:flex;gap:2rem}
+        .footer-bottom-links a{font-size:.75rem;color:rgba(255,255,255,.2);text-decoration:none;transition:color .3s}
+        .footer-bottom-links a:hover{color:rgba(255,255,255,.5)}
+
+        .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+        .reveal.visible{opacity:1;transform:translateY(0)}
+
+        @media(max-width:1024px){.multiples-layout,.info-grid{grid-template-columns:1fr}.timeline-details{grid-template-columns:1fr}.faq-layout{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}.inline-cta{flex-direction:column;text-align:center}}
+        @media(max-width:768px){nav{padding:1rem 1.5rem}nav.scrolled{padding:.75rem 1.5rem}.nav-links{display:none}.mobile-toggle{display:flex}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:2rem;gap:1.25rem;border-top:1px solid rgba(255,255,255,.06)}section{padding:4rem 1.5rem}.hero-content{padding:7rem 1.5rem 4rem}.hero-topics{flex-direction:column;align-items:center}.form-row{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}.sticky-cta{bottom:1rem;right:1rem;padding:.85rem 1.25rem;font-size:.8rem}}
+    </style>
+</head>
+<body>
+
+<nav id="navbar">
+    <a href="#" class="nav-logo">Corporate Finance <span>Gids</span></a>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#verkoop">Bedrijfsverkoop</a></li>
+        <li><a href="#overname">Overname</a></li>
+        <li><a href="#waardering">Waardering</a></li>
+        <li><a href="#financiering">Financiering</a></li>
+        <li><a href="#multiples">Multiples</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="javascript:void(0)" class="nav-cta-btn" onclick="openModal()">Terugbelverzoek</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<button class="sticky-cta" id="stickyCta" onclick="openModal()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Gratis Terugbelverzoek
+</button>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()">
+    <div class="modal">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <div id="formContainer">
+            <div class="modal-label">Vrijblijvend & Vertrouwelijk</div>
+            <h2>Spreek een adviseur</h2>
+            <p>Laat uw gegevens achter en een ervaren corporate finance adviseur bij u in de buurt neemt binnen 24 uur contact met u op.</p>
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-row">
+                    <div class="form-group"><label for="naam">Naam *</label><input type="text" id="naam" placeholder="Uw volledige naam" required></div>
+                    <div class="form-group"><label for="bedrijf">Bedrijfsnaam</label><input type="text" id="bedrijf" placeholder="Naam van uw bedrijf"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="email">E-mailadres *</label><input type="email" id="email" placeholder="uw@email.nl" required></div>
+                    <div class="form-group"><label for="telefoon">Telefoonnummer *</label><input type="tel" id="telefoon" placeholder="+31 6 1234 5678" required></div>
+                </div>
+                <div class="form-group">
+                    <label for="onderwerp">Waar gaat uw vraag over?</label>
+                    <select id="onderwerp">
+                        <option value="">Selecteer een onderwerp...</option>
+                        <option value="verkoop">Ik overweeg mijn bedrijf te verkopen</option>
+                        <option value="overname">Ik wil een bedrijf overnemen</option>
+                        <option value="waardering">Ik zoek een bedrijfswaardering</option>
+                        <option value="financiering">Ik zoek financiering</option>
+                        <option value="advies">Ik zoek strategisch advies</option>
+                        <option value="anders">Anders</option>
+                    </select>
+                </div>
+                <div class="form-group"><label for="toelichting">Korte toelichting</label><textarea id="toelichting" placeholder="Vertel kort waar u mee geholpen wilt worden..."></textarea></div>
+                <button type="submit" class="form-submit">Terugbelverzoek Versturen &rarr;</button>
+            </form>
+            <p class="form-privacy">Uw gegevens worden vertrouwelijk behandeld en uitsluitend gebruikt om u in contact te brengen met een geschikte adviseur.</p>
+        </div>
+        <div class="form-success" id="formSuccess">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="28" fill="#0a1628"/><path d="M18 28l7 7 13-13" stroke="#c9a84c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Bedankt voor uw aanvraag</h3>
+            <p>Een corporate finance adviseur neemt binnen 24 uur contact met u op.</p>
+        </div>
+    </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+        <div class="hero-badge">Onafhankelijk Kennisplatform</div>
+        <h1>Alles over <em>corporate finance</em> in Nederland</h1>
+        <p class="hero-sub">Hoe werkt een bedrijfsverkoop? Wat zijn gangbare EBITDA multiples? Welke waarderingsmethoden bestaan er? Op deze pagina vindt u uitgebreide, onafhankelijke informatie over alle aspecten van corporate finance.</p>
+        <div class="hero-topics">
+            <a href="#verkoop" class="hero-topic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> Bedrijfsverkoop</a>
+            <a href="#overname" class="hero-topic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg> Overname (Buy-Side)</a>
+            <a href="#waardering" class="hero-topic"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Waarderingsmethoden</a>
+            <a href="#financiering" class="hero-topic"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Financieringsvormen</a>
+        </div>
+    </div>
+</header>
+
+<!-- SECTION 1: BEDRIJFSVERKOOP -->
+<section id="verkoop" class="content-light">
+    <div class="section-inner">
+        <div class="section-label">Sell-Side Proces</div>
+        <h2 class="section-title">Hoe werkt een bedrijfsverkoop?</h2>
+        <p class="section-intro">Het verkopen van een bedrijf is een van de belangrijkste beslissingen die een ondernemer neemt. Een gestructureerd verkoopproces vergroot de kans op een succesvol resultaat en de hoogste opbrengst.</p>
+        <div class="timeline">
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <h3>Voorbereiding & Strategiebepaling</h3>
+                    <p>De basis voor een succesvolle verkoop wordt gelegd in de voorbereiding. In deze fase wordt de verkoopstrategie bepaald, een waardering uitgevoerd en het bedrijf "transactieklaar" gemaakt.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Bepalen verkoopstrategie en timing</div>
+                        <div class="timeline-detail">Uitvoeren indicatieve waardering</div>
+                        <div class="timeline-detail">Vendor due diligence (optioneel)</div>
+                        <div class="timeline-detail">Identificeren waardeverhogende maatregelen</div>
+                        <div class="timeline-detail">Selectie en aanstelling adviseurs</div>
+                        <div class="timeline-detail">Samenstellen dataroom</div>
+                    </div>
+                    <div class="timeline-duration">Doorlooptijd: 4 – 8 weken</div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <h3>Informatiememorandum & Longlist</h3>
+                    <p>Het informatiememorandum (IM) is het visitekaartje van uw bedrijf naar potentiële kopers. Dit document beschrijft het bedrijf, de markt, financiële prestaties en het groeipotentieel. Tegelijkertijd wordt een longlist van potentiële kopers opgesteld.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Opstellen informatiememorandum (IM)</div>
+                        <div class="timeline-detail">Opstellen teaser (anoniem profiel)</div>
+                        <div class="timeline-detail">Samenstellen longlist potentiële kopers</div>
+                        <div class="timeline-detail">Benadering via teaser + NDA</div>
+                    </div>
+                    <div class="timeline-duration">Doorlooptijd: 3 – 6 weken</div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <h3>Marktbenadering & Indicatieve Biedingen</h3>
+                    <p>Na ondertekening van een NDA ontvangen geselecteerde partijen het IM en worden zij uitgenodigd een indicatief bod uit te brengen. Voldoende concurrentie is cruciaal voor de beste prijs.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Versturen IM aan geïnteresseerde partijen</div>
+                        <div class="timeline-detail">Managementpresentaties</div>
+                        <div class="timeline-detail">Beantwoorden van vragen (Q&A)</div>
+                        <div class="timeline-detail">Vergelijking indicatieve biedingen</div>
+                    </div>
+                    <div class="timeline-duration">Doorlooptijd: 4 – 8 weken</div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">4</div>
+                <div class="timeline-content">
+                    <h3>Due Diligence</h3>
+                    <p>De geselecteerde koper voert een grondige due diligence uit: financieel, fiscaal, juridisch en commercieel. Een goed voorbereide dataroom is essentieel om vertraging te voorkomen.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Financiële due diligence</div>
+                        <div class="timeline-detail">Fiscale due diligence</div>
+                        <div class="timeline-detail">Juridische due diligence</div>
+                        <div class="timeline-detail">Commerciële due diligence</div>
+                    </div>
+                    <div class="timeline-duration">Doorlooptijd: 4 – 8 weken</div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">5</div>
+                <div class="timeline-content">
+                    <h3>Onderhandeling, Signing & Closing</h3>
+                    <p>Op basis van de due diligence wordt onderhandeld over de definitieve koopprijs, garanties en vrijwaringen. Na overeenstemming volgen signing en closing.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Onderhandeling koopprijs en voorwaarden</div>
+                        <div class="timeline-detail">Opstellen koopovereenkomst (SPA)</div>
+                        <div class="timeline-detail">Signing en closing</div>
+                        <div class="timeline-detail">Transitie en overdracht</div>
+                    </div>
+                    <div class="timeline-duration">Doorlooptijd: 4 – 8 weken</div>
+                </div>
+            </div>
+        </div>
+        <div class="inline-cta reveal">
+            <div class="inline-cta-text"><h3>Overweegt u uw bedrijf te verkopen?</h3><p>Laat uw gegevens achter voor een vrijblijvend gesprek met een ervaren adviseur.</p></div>
+            <button class="inline-cta-btn" onclick="openModal()">Terugbelverzoek</button>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 2: OVERNAME (BUY-SIDE) -->
+<section id="overname" class="content-dark">
+    <div class="section-inner">
+        <div class="section-label">Buy-Side Proces</div>
+        <h2 class="section-title">Hoe werkt een bedrijfsovername?</h2>
+        <p class="section-intro">Of u nu als ondernemer wilt groeien door acquisities, als private equity partij een platform wilt opbouwen, of een management buy-in overweegt — het overnameproces kent vaste fasen.</p>
+        <div class="timeline">
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <h3>Acquisitiestrategie & Target Screening</h3>
+                    <p>Elke succesvolle overname begint met een helder gedefinieerde acquisitiestrategie. Welk type bedrijf past bij uw strategie? Op basis hiervan wordt een systematische zoektocht uitgevoerd.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Definiëren acquisitiecriteria</div>
+                        <div class="timeline-detail">Marktanalyse en longlist</div>
+                        <div class="timeline-detail">Desktop research en shortlisting</div>
+                        <div class="timeline-detail">Eerste benadering van targets</div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <h3>Eerste Gesprekken & Indicatief Bod</h3>
+                    <p>Na verkennende gesprekken wordt een indicatief (niet-bindend) bod uitgebracht dat de basis vormt voor verdere onderhandelingen.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Ondertekening NDA</div>
+                        <div class="timeline-detail">Analyse informatiememorandum</div>
+                        <div class="timeline-detail">Indicatieve waardering</div>
+                        <div class="timeline-detail">Uitbrengen LOI / term sheet</div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <h3>Due Diligence & Waardebepaling</h3>
+                    <p>Na acceptatie van het indicatief bod krijgt u toegang tot de dataroom. Dit is het moment om alle aannames te toetsen en risico's te identificeren.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Financiële, fiscale en juridische DD</div>
+                        <div class="timeline-detail">Commerciële en operationele analyse</div>
+                        <div class="timeline-detail">IT en HR due diligence</div>
+                        <div class="timeline-detail">Definitieve waardebepaling</div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">4</div>
+                <div class="timeline-content">
+                    <h3>Financieringsarrangement</h3>
+                    <p>Parallel aan de DD wordt de financiering gestructureerd: benadering van banken en financiers, verkrijgen van commitments en afstemming van de structuur.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Opstellen financieringsmemorandum</div>
+                        <div class="timeline-detail">Benadering banken / financiers</div>
+                        <div class="timeline-detail">Verkrijgen financieringscommitment</div>
+                        <div class="timeline-detail">Afstemming condities en convenanten</div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-step reveal">
+                <div class="timeline-marker">5</div>
+                <div class="timeline-content">
+                    <h3>Onderhandeling & Closing</h3>
+                    <p>Onderhandelen van de SPA, afronden van alle voorwaarden en de daadwerkelijke closing. Na de overname volgt integratie — minstens zo belangrijk.</p>
+                    <div class="timeline-details">
+                        <div class="timeline-detail">Onderhandeling SPA en garanties</div>
+                        <div class="timeline-detail">Afronden opschortende voorwaarden</div>
+                        <div class="timeline-detail">Signing en closing</div>
+                        <div class="timeline-detail">Post-merger integratieplan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="inline-cta reveal">
+            <div class="inline-cta-text"><h3>Op zoek naar een overname?</h3><p>Laat u adviseren over het vinden en realiseren van de juiste acquisitie.</p></div>
+            <button class="inline-cta-btn" onclick="openModal()">Terugbelverzoek</button>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: WAARDERING -->
+<section id="waardering" class="content-light">
+    <div class="section-inner">
+        <div class="section-label">Waarderingsmethoden</div>
+        <h2 class="section-title">Hoe wordt een bedrijf gewaardeerd?</h2>
+        <p class="section-intro">Er bestaan verschillende methoden om de waarde van een bedrijf te bepalen. In de praktijk worden deze gecombineerd voor een betrouwbare waardebandbreedte.</p>
+        <div class="info-grid">
+            <div class="info-card reveal">
+                <div class="info-card-label">Methode 1</div>
+                <h3>Discounted Cash Flow (DCF)</h3>
+                <p>Waardeert een bedrijf op basis van toekomstige vrije kasstromen, contant gemaakt tegen de WACC. Geschikt voor bedrijven met voorspelbare kasstromen. De meest theoretisch zuivere methode.</p>
+                <div class="formula-box"><code>EV = &Sigma; (FCF&#8348; / (1 + WACC)&#8348;) + Terminal Value</code><div class="formula-desc">FCF = vrije kasstroom, WACC = gewogen gemiddelde vermogenskostenvoet</div></div>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Methode 2</div>
+                <h3>Multiple-Waardering (EV/EBITDA)</h3>
+                <p>Een kengetal (bijv. EBITDA) wordt vermenigvuldigd met een marktconform multiple. Het multiple wordt afgeleid van vergelijkbare bedrijven of recente transacties. Meest gangbaar in de praktijk.</p>
+                <div class="formula-box"><code>Enterprise Value = EBITDA &times; EV/EBITDA Multiple</code><div class="formula-desc">EBITDA = winst voor rente, belastingen, afschrijvingen en amortisatie</div></div>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Methode 3</div>
+                <h3>Vergelijkbare Transacties</h3>
+                <p>Baseert de waardering op prijzen betaald voor vergelijkbare bedrijven (precedent transactions). Houdt rekening met marktomstandigheden en strategische premies.</p>
+                <div class="formula-box"><code>EV = Kengetal &times; Impliciete multiple uit vergelijkbare deals</code><div class="formula-desc">Vergelijkbaarheid op sector, omvang, groei, geografie en timing</div></div>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Belangrijk begrip</div>
+                <h3>Enterprise Value vs. Equity Value</h3>
+                <p>Enterprise Value (EV) is de totale ondernemingswaarde. Equity Value is de waarde voor aandeelhouders: Equity Value = EV minus netto schuld. Bij overnames wordt onderhandeld over Enterprise Value, waarna correcties plaatsvinden voor de netto schuldpositie.</p>
+                <div class="formula-box"><code>Equity Value = Enterprise Value - Netto Schuld</code><div class="formula-desc">Netto schuld = rentedragende schulden minus vrij beschikbare liquide middelen</div></div>
+            </div>
+        </div>
+        <div class="inline-cta reveal">
+            <div class="inline-cta-text"><h3>Weten wat uw bedrijf waard is?</h3><p>Vraag een vrijblijvend gesprek aan over een waardering van uw onderneming.</p></div>
+            <button class="inline-cta-btn" onclick="openModal()">Terugbelverzoek</button>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: FINANCIERING -->
+<section id="financiering" class="content-dark">
+    <div class="section-inner">
+        <div class="section-label">Financieringsvormen</div>
+        <h2 class="section-title">Hoe wordt een overname gefinancierd?</h2>
+        <p class="section-intro">De financieringsstructuur heeft grote invloed op rendement en risico. In de Nederlandse markt zijn diverse vormen beschikbaar.</p>
+        <div class="info-grid">
+            <div class="info-card reveal">
+                <div class="info-card-label">Senior Debt</div>
+                <h3>Bancaire Financiering</h3>
+                <p>Meest voorkomende vorm. Banken financieren doorgaans 2,5x tot 4x EBITDA aan senior debt. Relatief lage rente, maar strikte convenanten en aflossingsverplichtingen. Vereist doorgaans 30-40% eigen vermogen.</p>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Mezzanine</div>
+                <h3>Mezzanine Financiering</h3>
+                <p>Achtergesteld aan senior bankschuld, hogere rente (8-15%). Minder operationele convenanten. Wordt gebruikt om het gat te dichten tussen bankfinanciering en eigen vermogen. Populair bij LBO's en MBO's.</p>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Verkoperslening</div>
+                <h3>Vendor Loan</h3>
+                <p>De verkoper laat een deel van de koopprijs als lening staan (typisch 10-30%). Verlaagt de financieringsbehoefte, toont vertrouwen en brengt belangen op een lijn. Looptijd doorgaans 2-5 jaar.</p>
+            </div>
+            <div class="info-card reveal">
+                <div class="info-card-label">Private Equity</div>
+                <h3>Private Equity & Eigen Vermogen</h3>
+                <p>PE-fondsen investeren eigen vermogen met als doel waardecreatie en een exit na 3-7 jaar. Brengen naast kapitaal ook strategie, netwerk en operationele ondersteuning. Typisch 30-50% van de transactiewaarde.</p>
+            </div>
+        </div>
+        <div class="info-card reveal" style="margin-top:1.5rem;max-width:100%">
+            <div class="info-card-label">Transactiestructuur</div>
+            <h3>Leveraged Buyout (LBO) — Typische Structuur</h3>
+            <p>Een LBO wordt grotendeels met vreemd vermogen gefinancierd. De kasstromen van het overgenomen bedrijf dekken de aflossing, waardoor het rendement op eigen vermogen wordt vergroot (leverage effect).</p>
+            <div class="timeline-details" style="margin-top:1rem">
+                <div class="timeline-detail">Senior bankfinanciering: 2,5x – 4x EBITDA</div>
+                <div class="timeline-detail">Mezzanine: 0,5x – 1,5x EBITDA</div>
+                <div class="timeline-detail">Vendor loan: 0,5x – 1x EBITDA</div>
+                <div class="timeline-detail">Eigen vermogen: 30-50% van EV</div>
+            </div>
+        </div>
+        <div class="inline-cta reveal">
+            <div class="inline-cta-text"><h3>Financiering nodig?</h3><p>Laat u adviseren over de juiste financieringsstructuur voor uw overname.</p></div>
+            <button class="inline-cta-btn" onclick="openModal()">Terugbelverzoek</button>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 5: MULTIPLES -->
+<section id="multiples" class="multiples-section">
+    <div class="section-inner">
+        <div class="section-label">Marktdata</div>
+        <h2 class="section-title">EBITDA multiples per sector in Nederland</h2>
+        <p class="section-intro">Onderstaande tabel geeft een indicatie van gangbare EV/EBITDA multiples in de Nederlandse MKB- en midmarket. De daadwerkelijke multiple hangt sterk af van bedrijfsspecifieke factoren.</p>
+        <div class="multiples-layout">
+            <div class="multiples-table reveal">
+                <div class="table-header"><h3>EV/EBITDA Multiples Nederland</h3><span>MKB & Midmarket — Indicatief 2025</span></div>
+                <div class="table-row header-row"><span>Sector</span><span>Bandbreedte</span><span>Mediaan</span></div>
+                <div class="table-row"><span class="sector">Technologie & SaaS</span><span class="range">8x – 18x</span><span class="median">12.5x</span></div>
+                <div class="table-row"><span class="sector">Healthcare & Farma</span><span class="range">8x – 14x</span><span class="median">10.5x</span></div>
+                <div class="table-row"><span class="sector">Zakelijke Dienstverlening</span><span class="range">6x – 10x</span><span class="median">7.5x</span></div>
+                <div class="table-row"><span class="sector">Food & Agri</span><span class="range">5x – 9x</span><span class="median">7.0x</span></div>
+                <div class="table-row"><span class="sector">E-commerce & Retail</span><span class="range">5x – 10x</span><span class="median">6.5x</span></div>
+                <div class="table-row"><span class="sector">Industrie & Productie</span><span class="range">4x – 8x</span><span class="median">6.0x</span></div>
+                <div class="table-row"><span class="sector">Bouw & Installatie</span><span class="range">4x – 7x</span><span class="median">5.5x</span></div>
+                <div class="table-row"><span class="sector">Transport & Logistiek</span><span class="range">4x – 7x</span><span class="median">5.5x</span></div>
+                <div class="table-row"><span class="sector">Horeca & Leisure</span><span class="range">4x – 7x</span><span class="median">5.0x</span></div>
+            </div>
+            <div>
+                <div class="multiples-context reveal">
+                    <h3>Wat beïnvloedt de multiple?</h3>
+                    <p>Twee bedrijven in dezelfde sector kunnen een zeer verschillende multiple ontvangen. De volgende factoren hebben de grootste impact:</p>
+                </div>
+                <div class="factor-list">
+                    <div class="factor-item reveal"><div class="factor-icon">&uarr;</div><div><h4>Omzetgroei & winstgevendheid</h4><p>Hogere groei en stabiele marges resulteren in een hogere multiple.</p></div></div>
+                    <div class="factor-item reveal"><div class="factor-icon">&#x27F3;</div><div><h4>Recurring revenue</h4><p>Terugkerende inkomsten verlagen risico en verhogen de multiple.</p></div></div>
+                    <div class="factor-item reveal"><div class="factor-icon">&#x25CE;</div><div><h4>Klantconcentratie</h4><p>Hoge afhankelijkheid van enkele klanten verlaagt de multiple.</p></div></div>
+                    <div class="factor-item reveal"><div class="factor-icon">&starf;</div><div><h4>Marktpositie & schaalbaarheid</h4><p>Marktleiders en schaalbare modellen ontvangen een premium.</p></div></div>
+                    <div class="factor-item reveal"><div class="factor-icon">&#x2295;</div><div><h4>Kwaliteit managementteam</h4><p>Een sterk, onafhankelijk team dat kan doordraaien is waardeverhogend.</p></div></div>
+                    <div class="factor-item reveal"><div class="factor-icon">&#x2261;</div><div><h4>Bedrijfsomvang (EBITDA)</h4><p>Grotere bedrijven ontvangen hogere multiples door lagere risicoperceptie.</p></div></div>
+                </div>
+            </div>
+        </div>
+        <div class="inline-cta reveal">
+            <div class="inline-cta-text"><h3>Weten wat uw bedrijf waard is?</h3><p>Vraag een vrijblijvend gesprek aan over de waarde van uw onderneming.</p></div>
+            <button class="inline-cta-btn" onclick="openModal()">Terugbelverzoek</button>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+    <div class="section-inner">
+        <div class="faq-layout">
+            <div>
+                <div class="section-label">Veelgestelde Vragen</div>
+                <h2 class="section-title">Veelgestelde vragen over corporate finance</h2>
+                <p class="section-intro" style="margin-bottom:0">Antwoorden op de meest voorkomende vragen over overnames, waarderingen en financiering in Nederland.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <button class="faq-question" onclick="toggleFaq(this)">Wat is het verschil tussen een asset deal en een share deal?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Bij een <strong>share deal</strong> koopt de koper de aandelen van de vennootschap — het hele bedrijf gaat over. Bij een <strong>asset deal</strong> koopt de koper specifieke activa en activiteiten. Kopers prefereren vaak een asset deal (risicouitsluiting, hogere afschrijvingsbasis), verkopers een share deal (eenvoud, fiscale behandeling verkoopwinst).</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">Wat kost een corporate finance adviseur?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Gangbare structuren: <strong>retainer</strong> (€3.000–€15.000/maand), <strong>success fee</strong> (1-5% van transactiewaarde), of een combinatie. Waarderingen: €5.000–€30.000+. Kleinere transacties kennen hogere percentuele fees.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">Hoe lang duurt een overnameproces?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Gemiddeld <strong>6 tot 12 maanden</strong>: voorbereiding (1-2 mnd), marktbenadering (2-3 mnd), due diligence (1-2 mnd), onderhandeling tot closing (1-3 mnd). Complexe transacties kunnen langer duren.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">Wat is EBITDA en waarom is het belangrijk?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p><strong>EBITDA</strong> = Earnings Before Interest, Taxes, Depreciation and Amortization. Het is de standaard maatstaf voor operationele winstgevendheid bij overnames, omdat het vergelijking mogelijk maakt ongeacht financierings- en fiscale structuur. De EBITDA wordt vaak "genormaliseerd" door eenmalige kosten en privé-uitgaven te corrigeren.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">Wat is een earn-out regeling?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Een <strong>earn-out</strong> is een aanvullende betaling afhankelijk van toekomstige prestaties (bijv. EBITDA-targets). Wordt ingezet om het verschil in waardeopvatting tussen koper en verkoper te overbruggen.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">Wanneer heb ik een corporate finance adviseur nodig?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Bij een (gedeeltelijke) bedrijfsverkoop, overname, financiering voor groei, onafhankelijke waardering, of strategische verkenning. Bij transacties boven €2-3 miljoen is het vrijwel altijd verstandig een adviseur in te schakelen.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="content-dark" style="text-align:center">
+    <div class="section-inner" style="max-width:720px">
+        <div class="section-label" style="justify-content:center">Vrijblijvend Gesprek</div>
+        <h2 class="section-title" style="color:var(--white)">Wilt u sparren met een ervaren adviseur?</h2>
+        <p style="font-size:1.05rem;color:rgba(255,255,255,.5);line-height:1.75;margin-bottom:2.5rem">Of u een verkoop, overname, waardering of financiering overweegt — wij brengen u in contact met een ervaren corporate finance adviseur in uw regio. Geheel vrijblijvend en vertrouwelijk.</p>
+        <button class="inline-cta-btn" onclick="openModal()" style="margin:0 auto;font-size:.9rem;padding:1.1rem 2.5rem">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Gratis Terugbelverzoek Aanvragen
+        </button>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">Corporate Finance <span>Gids</span></a>
+                <p>Onafhankelijk kennisplatform over corporate finance in Nederland. Informatie over bedrijfsovernames, waarderingen, financieringsvormen en de Nederlandse M&A-markt.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Kennisbank</h5>
+                <a href="#verkoop">Bedrijfsverkoop</a>
+                <a href="#overname">Bedrijfsovername</a>
+                <a href="#waardering">Waarderingsmethoden</a>
+                <a href="#financiering">Financieringsvormen</a>
+                <a href="#multiples">EBITDA Multiples</a>
+            </div>
+            <div class="footer-col">
+                <h5>Onderwerpen</h5>
+                <a href="#waardering">DCF Waardering</a>
+                <a href="#financiering">Leveraged Buyout</a>
+                <a href="#verkoop">Informatiememorandum</a>
+                <a href="#overname">Due Diligence</a>
+                <a href="#faq">Veelgestelde Vragen</a>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <a href="javascript:void(0)" onclick="openModal()">Terugbelverzoek</a>
+                <a href="mailto:info@corporatefinancegids.nl">E-mail</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Corporate Finance Gids Nederland. Alle rechten voorbehouden.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacybeleid</a>
+                <a href="#">Cookiebeleid</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50);document.getElementById('stickyCta').classList.toggle('visible',window.scrollY>600)});
+function toggleFaq(b){const i=b.parentElement,a=i.classList.contains('active');document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('active'));if(!a)i.classList.add('active')}
+function openModal(){document.getElementById('modalOverlay').classList.add('active');document.body.style.overflow='hidden';document.getElementById('formContainer').style.display='block';document.getElementById('formSuccess').style.display='none'}
+function closeModal(){document.getElementById('modalOverlay').classList.remove('active');document.body.style.overflow=''}
+function submitForm(e){e.preventDefault();const d={naam:document.getElementById('naam').value,bedrijf:document.getElementById('bedrijf').value,email:document.getElementById('email').value,telefoon:document.getElementById('telefoon').value,onderwerp:document.getElementById('onderwerp').value,toelichting:document.getElementById('toelichting').value,timestamp:new Date().toISOString()};console.log('Lead:',d);document.getElementById('formContainer').style.display='none';document.getElementById('formSuccess').style.display='block';document.getElementById('contactForm').reset();setTimeout(closeModal,3500)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
